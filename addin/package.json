@@ -17,7 +17,7 @@
     "setup:mac": "bash scripts/setup-mac.sh",
     "serve": "node scripts/serve.mjs"
   },
-  "license": "UNLICENSED",
+  "license": "CC-BY-NC-4.0",
   "devDependencies": {
     "@types/custom-functions-runtime": "^1.6.13",
     "@types/node": "^26.6.6",
